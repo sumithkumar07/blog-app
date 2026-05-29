@@ -1,0 +1,6 @@
+{
+  "name": "Social Media Blogging Platform",
+  "description": "A premium, fully-immersive blogging and social media discovery platform with dynamic storytelling, bento trending grids, active visual reader, and modern publishing features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
